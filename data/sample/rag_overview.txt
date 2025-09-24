@@ -1,0 +1,34 @@
+
+Retrieval-Augmented Generation (RAG) combines retrieval and generation to improve Large Language Models (LLMs). 
+
+RAG Architecture:
+The RAG system consists of two main components:
+1. Retrieval Component: Uses vector databases like FAISS for semantic search
+2. Generation Component: Uses LLMs to generate answers based on retrieved context
+
+Key Benefits:
+- Reduces hallucinations by providing relevant context
+- Improves answer accuracy and factual consistency
+- Enables knowledge-intensive tasks without fine-tuning
+- Provides source citations for transparency
+
+Implementation:
+- Embeddings are generated using models like Sentence-BERT
+- Documents are chunked into smaller pieces for efficient retrieval
+- Vector similarity search finds relevant chunks for each query
+- The LLM generates answers using both the query and retrieved context
+
+Applications:
+- Question answering systems
+- Chatbots with domain knowledge
+- Document search and summarization
+- Enterprise knowledge management
+
+Technical Details:
+RAG systems typically use transformer-based models for both retrieval and generation. The retrieval component creates dense vector representations of documents and queries, enabling semantic similarity search. The generation component uses pre-trained language models fine-tuned on question-answering tasks.
+
+Performance Considerations:
+- Chunk size affects retrieval precision and recall
+- Embedding model choice impacts semantic understanding
+- LLM model size balances quality and computational cost
+- Vector database selection affects search speed and scalability

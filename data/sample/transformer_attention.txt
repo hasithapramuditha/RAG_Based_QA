@@ -1,0 +1,68 @@
+
+The Transformer Architecture and Attention Mechanism
+
+The Transformer architecture, introduced in "Attention Is All You Need" (Vaswani et al., 2017), revolutionized natural language processing by replacing recurrent and convolutional layers with attention mechanisms.
+
+Key Innovation - Attention:
+The attention mechanism allows the model to focus on different parts of the input sequence when processing each element. This enables the model to capture long-range dependencies more effectively than RNNs.
+
+Self-Attention:
+Self-attention computes a weighted sum of all input positions, where the weights are determined by the compatibility between the current position and all other positions.
+
+Mathematical Formulation:
+Attention(Q,K,V) = softmax(QK^T/√d_k)V
+
+Where:
+- Q: Query matrix
+- K: Key matrix  
+- V: Value matrix
+- d_k: dimension of key vectors
+
+Multi-Head Attention:
+Instead of using a single attention function, the Transformer uses multiple attention heads in parallel. This allows the model to attend to different types of relationships simultaneously.
+
+MultiHead(Q,K,V) = Concat(head_1, ..., head_h)W^O
+
+Where each head is:
+head_i = Attention(QW_i^Q, KW_i^K, VW_i^V)
+
+Position Encoding:
+Since the Transformer doesn't have inherent notion of sequence order, positional encodings are added to input embeddings to provide position information.
+
+PE(pos, 2i) = sin(pos/10000^(2i/d_model))
+PE(pos, 2i+1) = cos(pos/10000^(2i/d_model))
+
+Transformer Architecture:
+The Transformer consists of an encoder and decoder, each containing multiple identical layers:
+
+Encoder Layer:
+1. Multi-head self-attention
+2. Add & Norm (residual connection + layer normalization)
+3. Position-wise feed-forward network
+4. Add & Norm
+
+Decoder Layer:
+1. Masked multi-head self-attention
+2. Add & Norm
+3. Multi-head attention over encoder output
+4. Add & Norm
+5. Position-wise feed-forward network
+6. Add & Norm
+
+Advantages of Transformers:
+- Parallelization: Unlike RNNs, all positions can be processed simultaneously
+- Long-range dependencies: Attention mechanism captures relationships across the entire sequence
+- Interpretability: Attention weights provide insights into model decisions
+- Scalability: Architecture scales well with increased model size and data
+
+Applications:
+- Machine translation: BLEU score improvements over previous methods
+- Language modeling: GPT models use decoder-only architecture
+- Text understanding: BERT uses encoder-only architecture
+- Image processing: Vision Transformers (ViTs) apply attention to image patches
+
+Modern Developments:
+- BERT: Bidirectional encoder representations
+- GPT: Generative pre-trained transformers
+- T5: Text-to-text transfer transformer
+- Vision Transformers: Applying attention to computer vision tasks

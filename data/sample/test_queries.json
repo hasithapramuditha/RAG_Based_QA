@@ -1,0 +1,34 @@
+[
+  {
+    "question": "What is RAG and how does it work?",
+    "expected_answer": "RAG (Retrieval-Augmented Generation) combines retrieval and generation to improve Large Language Models by first retrieving relevant documents using vector similarity search, then using an LLM to generate answers based on the retrieved context."
+  },
+  {
+    "question": "What are the benefits of using RAG?",
+    "expected_answer": "RAG reduces hallucinations, improves answer accuracy and factual consistency, enables knowledge-intensive tasks without fine-tuning, and provides source citations for transparency."
+  },
+  {
+    "question": "How does the attention mechanism work in Transformers?",
+    "expected_answer": "The attention mechanism allows the model to focus on different parts of the input sequence when processing each element. It computes a weighted sum of all input positions, where weights are determined by compatibility between positions."
+  },
+  {
+    "question": "What is BERT and how is it different from other models?",
+    "expected_answer": "BERT (Bidirectional Encoder Representations from Transformers) is a model that uses bidirectional training, unlike previous models that process text left-to-right or right-to-left. It can see the entire input sequence at once."
+  },
+  {
+    "question": "What are vector databases used for?",
+    "expected_answer": "Vector databases are specialized databases designed to store, index, and search high-dimensional vectors efficiently. They enable similarity search based on vector distance metrics and are essential for semantic search in RAG systems."
+  },
+  {
+    "question": "What is machine learning?",
+    "expected_answer": "Machine learning is a subset of artificial intelligence that focuses on algorithms that can learn from data without being explicitly programmed."
+  },
+  {
+    "question": "What are the types of machine learning?",
+    "expected_answer": "The main types are supervised learning (uses labeled data for classification/regression), unsupervised learning (finds patterns in unlabeled data like clustering), and reinforcement learning (learns through interaction with environment)."
+  },
+  {
+    "question": "How does multi-head attention work?",
+    "expected_answer": "Multi-head attention uses multiple attention heads in parallel, allowing the model to attend to different types of relationships simultaneously. Each head computes attention independently, and the results are concatenated."
+  }
+]

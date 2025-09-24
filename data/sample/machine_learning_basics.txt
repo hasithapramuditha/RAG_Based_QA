@@ -1,0 +1,63 @@
+
+Machine Learning Fundamentals
+
+Machine learning is a subset of artificial intelligence that focuses on algorithms that can learn from data without being explicitly programmed.
+
+Types of Machine Learning:
+
+1. Supervised Learning:
+- Uses labeled training data
+- Examples: classification, regression
+- Algorithms: linear regression, decision trees, neural networks
+
+2. Unsupervised Learning:
+- Finds patterns in unlabeled data
+- Examples: clustering, dimensionality reduction
+- Algorithms: k-means, PCA, autoencoders
+
+3. Reinforcement Learning:
+- Learns through interaction with environment
+- Examples: game playing, robotics
+- Algorithms: Q-learning, policy gradient methods
+
+Key Concepts:
+
+Feature Engineering:
+- Selecting relevant input variables
+- Transforming raw data into features
+- Handling missing values and outliers
+
+Model Evaluation:
+- Training vs. testing data
+- Cross-validation techniques
+- Metrics: accuracy, precision, recall, F1-score
+
+Overfitting and Underfitting:
+- Overfitting: model performs well on training data but poorly on test data
+- Underfitting: model is too simple to capture underlying patterns
+- Solutions: regularization, dropout, early stopping
+
+Deep Learning:
+Deep learning uses neural networks with multiple hidden layers to learn complex patterns in data.
+
+Convolutional Neural Networks (CNNs):
+- Specialized for image processing
+- Use convolutional layers to detect features
+- Applications: image classification, object detection
+
+Recurrent Neural Networks (RNNs):
+- Process sequential data
+- Maintain hidden state across time steps
+- Applications: natural language processing, time series
+
+Transformers:
+- Attention-based architecture
+- Parallel processing of sequences
+- Foundation for modern NLP models like BERT and GPT
+
+Applications of Machine Learning:
+- Computer vision: image recognition, medical imaging
+- Natural language processing: translation, chatbots
+- Recommendation systems: e-commerce, streaming
+- Autonomous vehicles: perception, decision making
+- Healthcare: drug discovery, diagnosis assistance
